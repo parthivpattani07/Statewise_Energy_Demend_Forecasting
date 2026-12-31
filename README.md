@@ -80,4 +80,7 @@ The blend is the selected model. Its forecast is saved in `v2/outputs/final_fore
 - v1 cleans the whole dataset before validation, using some later values, so its score may be optimistic.
 - In v2, the blend was chosen on the same windows used to report its score, and its lead over LightGBM is very small.
 - Accuracy varies by period. The latest window (25 September to 22 October 2026) scored about 0.15 or worse in both versions.
+
+## Acknowledgments
+* Portions of the code and debugging were assisted by AI tools(claude, chatgpt)
  
