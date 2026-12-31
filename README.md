@@ -10,7 +10,7 @@ Forecasting daily energy met (`energy_met_mu`, in million units) for 20 Indian s
  
 | | v1 | v2 |
 |---|---|---|
-| Layout | One notebook | Five notebooks |
+| Layout | Two notebook | Five notebooks |
 | Models | LightGBM | ARIMA, XGBoost, LightGBM and a blend |
 | Scale error repair | Centred 91-day median | Past-only 31-day median |
 | Long repeated readings | Kept | Masked from the sixth day |
@@ -21,18 +21,19 @@ Forecasting daily energy met (`energy_met_mu`, in million units) for 20 Indian s
 ```
 .
 ├── README.md
-├── requirements.txt
-├── v1/
-│   ├── lightgbm_forecast.ipynb
-│   └── train.csv
-└── v2/
-    ├── 01_data_cleaning.ipynb
-    ├── 02_arima.ipynb
-    ├── 03_lightgbm.ipynb
-    ├── 04_xgboost.ipynb
-    ├── 05_model_comparison.ipynb
+└── src/
+    ├── requirements.txt
     ├── train.csv
-    └── outputs/
+    ├── v1/
+    │   ├── 01_data_cleaning.ipynb
+    │   └── 02_lightgbm_model.ipynb
+    └── v2/
+        ├── 01_data_cleaning.ipynb
+        ├── 02_arima.ipynb
+        ├── 03_lightgbm.ipynb
+        ├── 04_xgboost.ipynb
+        ├── 05_model_comparison.ipynb
+        └── outputs/
 ```
  
 ## How to run
